@@ -38,6 +38,7 @@ This repository brings together small Python applications developed while learni
 | Project | Description |
 |---|---|
 | [Travel Weather Planner](projects/05_utility_applications/travel-weather-planner/) | Explore a travel-planning application involving weather information. |
+| [User Configuration Manager](projects/05_utility_applications/user_configuration_manager/) | A Python application to add, update, delete, and view user configuration settings using dictionaries. |
 
 ## 🛠️ Technologies Used
 
