@@ -1,6 +1,6 @@
 # Python Mini Projects 🐍
 
-A collection of 13 beginner-friendly Python projects built to strengthen programming fundamentals, logical thinking, and practical problem-solving skills.
+A collection of 14 beginner-friendly Python projects built to strengthen programming fundamentals, logical thinking, and practical problem-solving skills.
 
 This repository brings together small Python applications developed while learning and practising Python programming.
 
