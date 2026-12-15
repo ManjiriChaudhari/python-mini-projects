@@ -1,6 +1,6 @@
 # Python Mini Projects 🐍
 
-A collection of 12 beginner-friendly Python projects built to strengthen programming fundamentals, logical thinking, and practical problem-solving skills.
+A collection of 13 beginner-friendly Python projects built to strengthen programming fundamentals, logical thinking, and practical problem-solving skills.
 
 This repository brings together small Python applications developed while learning and practising Python programming.
 
@@ -27,6 +27,7 @@ This repository brings together small Python applications developed while learni
 | [Movie Collection Manager](projects/03_data_and_record_management/movie-collection-manager/) | Manage a collection of movies. |
 | [Report Card Printer](projects/03_data_and_record_management/report-card-printer/) | Generate student report cards. |
 | [Student Marks Analyzer](projects/03_data_and_record_management/student-marks-analyzer/) | Analyse student marks using Python. |
+| [Medical Data Validator](projects/03_data_and_record_management/medical-data-validator/) | Validates medical records using Python.|
 
 ### 4. Object-Oriented Programming
 | Project | Description |
