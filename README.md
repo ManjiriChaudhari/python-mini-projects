@@ -1,6 +1,6 @@
 # Python Mini Projects 🐍
 
-A collection of 14 beginner-friendly Python projects built to strengthen programming fundamentals, logical thinking, and practical problem-solving skills.
+A collection of 15 beginner-friendly Python projects built to strengthen programming fundamentals, logical thinking, and practical problem-solving skills.
 
 This repository brings together small Python applications developed while learning and practising Python programming.
 
@@ -19,6 +19,7 @@ This repository brings together small Python applications developed while learni
 | [Caesar Cipher](projects/02_logic_and_strings/caesar-cipher/) | Practise string manipulation through a basic encryption technique. |
 | [Number Pattern Generator](projects/02_logic_and_strings/number-pattern-generator/) | Generate number patterns using programming logic. |
 | [PIN Extractor](projects/02_logic_and_strings/pin-extractor/) | Practise extracting and processing PIN-related information. |
+| [Debug an ISBN Validator](projects/02_logic_and_strings/debug_isbn_validator/) | Validates ISBN-10 and ISBN-13 codes using string manipulation and exception handling. |
 
 ### 3. Data and Record Management
 | Project | Description |
