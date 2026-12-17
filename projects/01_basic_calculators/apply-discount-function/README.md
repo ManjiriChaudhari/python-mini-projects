@@ -3,7 +3,7 @@
 A Python project that calculates the final price of a product after applying a percentage discount. It includes input validation to ensure that only valid prices and discount percentages are accepted.
 
 ## 📌 Features
-
+ 
 - Calculates the final price after applying a discount.
 - Validates that the price is numeric.
 - Validates that the discount is numeric.
